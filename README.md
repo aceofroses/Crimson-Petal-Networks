@@ -11,4 +11,4 @@ Any resemblance to real businesses or persons is unintentional.
 - CSS3
 
 ## Live Site
-[View the live site here](https://aceofroses.github.io/crimson-petal-networks)
+[View the live site here](https://aceofroses.github.io/Crimson-Petal-Networks/)

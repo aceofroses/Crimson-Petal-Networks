@@ -1,0 +1,87 @@
+body {
+background-image: url('images/image_2.jpg');
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+
+main {
+background-image: linear-gradient(to bottom, #860000, #5B0000);
+color: white;
+text-shadow: 5px 5px 10px #000000;
+border: 3px solid #5B0000;
+border-radius: 15px;
+}
+
+footer {
+color: white;
+background-image: linear-gradient(to bottom, #860000, #5B0000);
+border: 3px solid #5B0000;
+border-radius: 15px;
+}
+
+header {
+width: 100%;
+overflow: hidden;
+}
+
+nav {
+background-image: linear-gradient(to bottom, #860000, #5B0000);
+float: left;
+width: 10%;
+min-height: 100vh;
+padding: 10px;
+box-sizing: border-box;
+border: 3px solid #5B0000;
+border-radius: 15px;
+}
+
+main {
+float: left;
+width: 90%;
+padding: 20px;
+box-sizing: border-box;
+}
+
+footer {
+clear: both;
+width: 100%;
+text-align: center;
+padding: 10px;
+background-color: #5B0000;
+}
+
+main a:link{
+color: #FFFFFF;
+font-style: italic;
+text-decoration: underline;
+}
+
+main a:visited {
+color: #FFFFFF;
+}
+
+main a:hover {
+color: #FFFFFF;
+background-color: #A80F0F;
+}
+
+nav ul {
+list-style-image: url('favicon-package/favicon.png');
+}
+
+nav a:link{
+color: #FFFFFF;
+text-decoration: none;
+}
+
+nav a:visited {
+  color: #FFFFFF;
+}
+
+nav a:hover{
+color: #FFFFFF;
+background-color: #A80F0F;
+text-decoration: underline;
+}
+
